@@ -41,6 +41,50 @@ For every browser-preview window, its sample-data behavior and the available con
 4. If you've been assigned but can't continue, say so in the issue so someone else can pick it up. Assigned issues with no activity for 7 days may be reassigned.
 5. Have an idea that isn't an issue yet? Open one first, so we can agree on the scope before you write code.
 
+### 🤝 How to Claim Issues
+
+**Before commenting to claim:**
+- Read the issue description carefully
+- Check if there's any relevant discussion in comments
+- Make sure you understand what "done" looks like
+
+**When you comment:**
+```
+Hi! I'd like to work on this. I have experience with [mention relevant tech: TypeScript/Rust/Python/etc].
+
+Brief plan:
+1. ...
+2. ...
+
+Any questions before I start?
+```
+
+### 📋 Pull Request Checklist
+
+Before submitting your PR, ensure:
+
+- [ ] Tests written/updated for the changes
+- [ ] All CI checks pass (`pnpm check:protocol`, `lint`, `typecheck`, `test`)
+- [ ] Documentation updated (README, docs/, or inline comments)
+- [ ] Commit messages follow conventional format: `type(scope): description`
+- [ ] PR description explains what changed, why, and how tested
+- [ ] No breaking changes without prior discussion
+- [ ] Labels applied (WOCS, level, area)
+
+### ✍️ Commit Message Format
+
+Follow conventional commits:
+
+```
+feat(area): add new feature description
+fix(area): resolve bug description
+docs(area): update documentation
+style(area): formatting, missing semicolons, etc.
+refactor(area): code restructuring
+test(area): add or update tests
+chore(area): maintenance, dependency updates
+```
+
 Questions are welcome in the issue itself or in Hikari's forum on the Code Social Discord. Please keep discussion public rather than in DMs, so everyone can learn from it.
 
 ## Make your change

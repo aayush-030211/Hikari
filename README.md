@@ -28,6 +28,34 @@ She stands beside your windows, talks with you in English, हिंदी and H
 > [!NOTE]
 > Hikari is in early development. The desktop app runs from source and includes a scripted lip-sync demo. Local voice, memory (word and trigram search, with no embeddings yet), voice adaptation and approved Mac tools run through the core, as does the WhatsApp and Telegram phone bridge (not yet tested on real accounts), and Settings lets you choose her profile picture. Production hardening of the voice and language pipeline, memory embeddings and consolidation, and real-device verification of voice training and Mac automation are still in development.
 
+## 📋 Prerequisites
+
+| Requirement | Version | Purpose |
+|-------------|---------|---------|
+| **macOS** | 13+ (Apple Silicon) | Native desktop execution |
+| **Xcode Command Line Tools** | Latest | Rust compilation |
+| **Node.js** | 24.x | Frontend development |
+| **pnpm** | 12.x | Package management |
+| **Rust** | 1.100+ | Tauri native backend |
+| **uv** | Latest | Python environment |
+
+Install Node.js and Rust:
+```bash
+# Install Node.js 24
+brew install node@24  # or use n, fnm, or nvm
+
+# Install Rust via rustup
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+rustup default stable
+rustup update 1.100
+
+# Install pnpm
+npm install -g pnpm@12
+
+# Install uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
 ## Quick start
 
 You’ll need macOS 13 or later on Apple Silicon, Xcode Command Line Tools, Node 24, pnpm 12, and Rust 1.100 or later. The Rust checks pin 1.100. [Rustup](https://rustup.rs) · [CI configuration](.github/workflows/rust.yml)
